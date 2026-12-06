@@ -40,6 +40,11 @@ def main():
 
         elif choice == "2":
             fuel = add_fuel(fuel)
+        if fuel <= 0 :
+            print("not enough")
+        if fuel >= 100:
+            print("it's full")
+
 
         elif choice == "3":
             oxygen = add_oxygen(oxygen)
