@@ -2,7 +2,9 @@ def show_intro():
     print("==============================")
     print("     SPACE MISSION CONTROL")
     print("==============================")
+    
     print("Hello Welcome to Space Mission Control")
+
 
 
 def add_fuel(fuel):
@@ -40,14 +42,17 @@ def main():
 
         elif choice == "2":
             fuel = add_fuel(fuel)
-        if fuel <= 0 :
-            print("not enough")
-        if fuel >= 100:
-            print("it's full")
-
 
         elif choice == "3":
             oxygen = add_oxygen(oxygen)
+        if oxygen <= 20:
+            print("you have only 20 oxygen left ")
+
+        if oxygen <= 0:
+            print("it good")
+
+        if oxygen >= 0 : 
+            print("not enoght")
 
         elif choice == "4":
             print("Mission ended!")
