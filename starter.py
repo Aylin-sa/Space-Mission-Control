@@ -2,7 +2,9 @@ def show_intro():
     print("==============================")
     print("     SPACE MISSION CONTROL")
     print("==============================")
-    print("Hi Welcome to Space Mission Control")
+    
+    print("Hello Welcome to Space Mission Control")
+
 
 
 def add_fuel(fuel):
